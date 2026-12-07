@@ -1,0 +1,15 @@
+# Installed applications, installers, credentials and machine-specific output.
+/RustDesk/
+/EasyTier/
+/.cache/
+/.local/
+/logs/
+*.log
+*.zip
+*.exe
+*.msi
+*.dll
+*.sys
+*.local.*
+/.vs/
+/.vscode/
